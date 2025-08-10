@@ -1,5 +1,5 @@
 from src.models.sample_models import *
-from src.models import Book
+from src.models import Book, Todo
 from src.utils.db_utils import Base, get_database_url
 
 from sqlalchemy import create_engine
